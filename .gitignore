@@ -1,0 +1,20 @@
+# --- Angular / Node ---
+/dist
+/tmp
+/out-tsc
+/node_modules
+.angular/
+.sass-cache/
+/coverage
+npm-debug.log*
+yarn-error.log
+testem.log
+.env
+.claude/
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+~$*
+.idea/
+.vscode/
